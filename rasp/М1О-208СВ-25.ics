@@ -2,20 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DTEND:20260921T164500Z
-LOCATION:1-1 ангар
-DTSTART:20260921T151500Z
-SUMMARY:ЛК Теория поиска инновационных решений и ТРИЗ
-UID:a7691d0f5ec7dd88ffaacd298b0bd371
-END:VEVENT
-BEGIN:VEVENT
-DTEND:20261214T164500Z
-LOCATION:1-1 ангар
-DTSTART:20261214T151500Z
-SUMMARY:ЛК Теория поиска инновационных решений и ТРИЗ
-UID:4acf2d37740088b43ca116ab5dfc9639
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Агульник Алексей Борисович
 DTEND:20260902T164500Z
 LOCATION:7-404
@@ -40,13 +26,6 @@ SUMMARY:ЛК Инженерные методы проектирования ко
 UID:f3a0041c9ae78f5c2efc7e9a5adba3f9
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20261130T164500Z
-LOCATION:1-1 ангар
-DTSTART:20261130T151500Z
-SUMMARY:ЛК Теория поиска инновационных решений и ТРИЗ
-UID:e1392c6d6479e050f719c47a334cdc31
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Хорев Тимофей Сергеевич
 DTEND:20261117T183000Z
 LOCATION:3-342
@@ -61,13 +40,6 @@ LOCATION:7-406
 DTSTART:20260905T060000Z
 SUMMARY:ЛК Методики проектирования беспилотных летательных аппаратов различных аэродинамических схем
 UID:bacc607c681f5886e7077c35fc046917
-END:VEVENT
-BEGIN:VEVENT
-DTEND:20261116T183000Z
-LOCATION:1-1 ангар
-DTSTART:20261116T170000Z
-SUMMARY:ПЗ Теория поиска инновационных решений и ТРИЗ
-UID:43cc06819d976dd0771d1ac289261636
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Пивоваров Дмитрий Евгеньевич
@@ -118,11 +90,12 @@ SUMMARY:ЛК Двигательные и энергетические устан
 UID:caa83410eae211c8ec734f19fbe0735a
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20261019T164500Z
+DESCRIPTION:Левин Дмитрий Николаевич
+DTEND:20261005T183000Z
 LOCATION:1-1 ангар
-DTSTART:20261019T151500Z
-SUMMARY:ЛК Теория поиска инновационных решений и ТРИЗ
-UID:d7a84e13651c5f957dba28aaa143b74d
+DTSTART:20261005T170000Z
+SUMMARY:ПЗ Теория поиска инновационных решений и ТРИЗ
+UID:75fda94bafc150be401ff3f9f756caeb
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Пивоваров Дмитрий Евгеньевич
@@ -133,12 +106,12 @@ SUMMARY:ЛР Анализ и обработка данных
 UID:23496a5b3b815a1ad49fcebc622f521f
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Яковлева Маргарита Владимировна
-DTEND:20261216T164500Z
-LOCATION:5-235
-DTSTART:20261216T151500Z
-SUMMARY:ЛК Бизнес-планирование и оценка авиатранспортных проектов
-UID:ebbe41efaceb369e8c3d55e60f3ce453
+DESCRIPTION:Левин Дмитрий Николаевич
+DTEND:20260907T183000Z
+LOCATION:1-1 ангар
+DTSTART:20260907T170000Z
+SUMMARY:ПЗ Теория поиска инновационных решений и ТРИЗ
+UID:7bbe6b8b27d1f0c003eb54597a011544
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Хорев Тимофей Сергеевич
@@ -149,19 +122,20 @@ SUMMARY:ЛК Алгоритмические и математические ос
 UID:6800272700b0f3cfd44fd52c26af1a73
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Левин Дмитрий Николаевич
+DTEND:20261130T164500Z
+LOCATION:1-1 ангар
+DTSTART:20261130T151500Z
+SUMMARY:ЛК Теория поиска инновационных решений и ТРИЗ
+UID:6940a6c24702ef75ab51b11400f63ad9
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Яковлева Маргарита Владимировна
 DTEND:20261021T164500Z
 LOCATION:5-235
 DTSTART:20261021T151500Z
 SUMMARY:ЛК Бизнес-планирование и оценка авиатранспортных проектов
 UID:6e2ddcfe92f74655bae11f7c5ed2f000
-END:VEVENT
-BEGIN:VEVENT
-DTEND:20260907T183000Z
-LOCATION:1-1 ангар
-DTSTART:20260907T170000Z
-SUMMARY:ПЗ Теория поиска инновационных решений и ТРИЗ
-UID:cda895c05d997e15e7b77d1a53f8d83c
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Хорев Тимофей Сергеевич
@@ -186,6 +160,14 @@ LOCATION:3-342
 DTSTART:20261117T151500Z
 SUMMARY:ЛР Алгоритмические и математические основы функционирования систем управления и навигации
 UID:9c760133c1a473bc28199ae056a48a3f
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Яковлева Маргарита Владимировна
+DTEND:20261216T164500Z
+LOCATION:5-235
+DTSTART:20261216T151500Z
+SUMMARY:ЛК Бизнес-планирование и оценка авиатранспортных проектов
+UID:ebbe41efaceb369e8c3d55e60f3ce453
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Хорев Тимофей Сергеевич
@@ -268,6 +250,14 @@ SUMMARY:ЛК Алгоритмические и математические ос
 UID:fffe4bc012e3a08e6543e97699f7e46e
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Левин Дмитрий Николаевич
+DTEND:20261214T183000Z
+LOCATION:1-1 ангар
+DTSTART:20261214T170000Z
+SUMMARY:ПЗ Теория поиска инновационных решений и ТРИЗ
+UID:ad799c57b2e3c5ad8a34a30c192f57bd
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Карпович Елена Анатольевна
 DTEND:20260926T091500Z
 LOCATION:7-406
@@ -284,27 +274,12 @@ SUMMARY:ЛК Инженерные методы проектирования ко
 UID:2108a0b0616987237a1f402495d97d87
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20260921T183000Z
-LOCATION:1-1 ангар
-DTSTART:20260921T170000Z
-SUMMARY:ПЗ Теория поиска инновационных решений и ТРИЗ
-UID:cb388c86fa28fd881ce5b357f4962f06
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Дьяконов Дмитрий Александрович
 DTEND:20261106T164500Z
 LOCATION:24-512
 DTSTART:20261106T151500Z
 SUMMARY:ПЗ Инженерные методы проектирования конструкций БВС
 UID:c7334e26782d2ba919ad67dd56b1556d
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Дьяконов Дмитрий Александрович
-DTEND:20261120T164500Z
-LOCATION:24-512
-DTSTART:20261120T151500Z
-SUMMARY:ПЗ Инженерные методы проектирования конструкций БВС
-UID:215f2ffab8c2daede5dbae8356195fdc
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Агульник Алексей Борисович
@@ -315,6 +290,14 @@ SUMMARY:ЛК Двигательные и энергетические устан
 UID:ce82dfe835f626495c522900ad45ea4b
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Дьяконов Дмитрий Александрович
+DTEND:20261120T164500Z
+LOCATION:24-512
+DTSTART:20261120T151500Z
+SUMMARY:ПЗ Инженерные методы проектирования конструкций БВС
+UID:215f2ffab8c2daede5dbae8356195fdc
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Яковлева Маргарита Владимировна
 DTEND:20261223T164500Z
 LOCATION:5-235
@@ -323,12 +306,28 @@ SUMMARY:ЛК Бизнес-планирование и оценка авиатр�
 UID:4167201fbc3ec228ee01c0dd5018edd3
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Левин Дмитрий Николаевич
+DTEND:20260921T164500Z
+LOCATION:1-1 ангар
+DTSTART:20260921T151500Z
+SUMMARY:ЛК Теория поиска инновационных решений и ТРИЗ
+UID:cb8fe108962d9af324263638ebe6c826
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Карпович Елена Анатольевна
 DTEND:20261226T091500Z
 LOCATION:7-406
 DTSTART:20261226T074500Z
 SUMMARY:ЛР Методики проектирования беспилотных летательных аппаратов различных аэродинамических схем
 UID:93fc88d78a4f9d480f4f0d47f4b9a10c
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Левин Дмитрий Николаевич
+DTEND:20261116T164500Z
+LOCATION:1-1 ангар
+DTSTART:20261116T151500Z
+SUMMARY:ЛК Теория поиска инновационных решений и ТРИЗ
+UID:ed8d1025db056e63b405f352babcb5da
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Карпович Елена Анатольевна
@@ -379,13 +378,6 @@ SUMMARY:ПЗ Алгоритмические и математические ос
 UID:2414d25b88da8399fe16e197dc6c8a0f
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20261005T183000Z
-LOCATION:1-1 ангар
-DTSTART:20261005T170000Z
-SUMMARY:ПЗ Теория поиска инновационных решений и ТРИЗ
-UID:ef62d145c673148f27c31d2d1323f76b
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Агульник Алексей Борисович
 DTEND:20261125T183000Z
 LOCATION:7-404
@@ -394,19 +386,20 @@ SUMMARY:ЛК Двигательные и энергетические устан
 UID:76fa18c582ddd6315dab49f320c5d126
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Левин Дмитрий Николаевич
+DTEND:20261214T164500Z
+LOCATION:1-1 ангар
+DTSTART:20261214T151500Z
+SUMMARY:ЛК Теория поиска инновационных решений и ТРИЗ
+UID:29d6b3bf6b7aae9eff5433bf80c88a27
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Карпович Елена Анатольевна
 DTEND:20260905T091500Z
 LOCATION:7-406
 DTSTART:20260905T074500Z
 SUMMARY:ЛК Методики проектирования беспилотных летательных аппаратов различных аэродинамических схем
 UID:5b6d19bdc663a967a4bedc1d1ba5889e
-END:VEVENT
-BEGIN:VEVENT
-DTEND:20261130T183000Z
-LOCATION:1-1 ангар
-DTSTART:20261130T170000Z
-SUMMARY:ПЗ Теория поиска инновационных решений и ТРИЗ
-UID:c1be65fe95872fbb21b423ecb4065167
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Хорев Тимофей Сергеевич
@@ -433,13 +426,6 @@ SUMMARY:ЛК Бизнес-планирование и оценка авиатр�
 UID:d58e1f69ee87615d8b4cd6061a646d0f
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20260907T164500Z
-LOCATION:1-1 ангар
-DTSTART:20260907T151500Z
-SUMMARY:ЛК Теория поиска инновационных решений и ТРИЗ
-UID:ff5f24b8f2bde4eb715970ca0539a786
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Гнесин Евгений Михайлович
 DTEND:20261105T164500Z
 LOCATION:2-215(2В)
@@ -448,20 +434,20 @@ SUMMARY:ЛР Двигательные и энергетические устан
 UID:faa780b575a756acf0999f1e2ef48eee
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Дьяконов Дмитрий Александрович
-DTEND:20261002T183000Z
-LOCATION:24-512
-DTSTART:20261002T170000Z
-SUMMARY:ЛК Инженерные методы проектирования конструкций БВС
-UID:6b1c616307be3bd0f4755d7cdf96fbf7
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Гнесин Евгений Михайлович
 DTEND:20261105T183000Z
 LOCATION:2-215(2В)
 DTSTART:20261105T170000Z
 SUMMARY:ЛР Двигательные и энергетические установки БЛА
 UID:1c56acde820e8589c1ed1c40a04c7de7
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Дьяконов Дмитрий Александрович
+DTEND:20261002T183000Z
+LOCATION:24-512
+DTSTART:20261002T170000Z
+SUMMARY:ЛК Инженерные методы проектирования конструкций БВС
+UID:6b1c616307be3bd0f4755d7cdf96fbf7
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Дьяконов Дмитрий Александрович
@@ -478,13 +464,6 @@ LOCATION:24-512
 DTSTART:20261009T170000Z
 SUMMARY:ЛК Инженерные методы проектирования конструкций БВС
 UID:1dd2ab401d9184b38371acd9cf2bf7ac
-END:VEVENT
-BEGIN:VEVENT
-DTEND:20261005T164500Z
-LOCATION:1-1 ангар
-DTSTART:20261005T151500Z
-SUMMARY:ЛК Теория поиска инновационных решений и ТРИЗ
-UID:4576bc15ff159cacb6708fd8f72ad0a3
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Карпович Елена Анатольевна
@@ -655,12 +634,28 @@ SUMMARY:ЛР Методики проектирования беспилотны�
 UID:4309e73f69fffe064874d417c7c1b638
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Левин Дмитрий Николаевич
+DTEND:20261130T183000Z
+LOCATION:1-1 ангар
+DTSTART:20261130T170000Z
+SUMMARY:ПЗ Теория поиска инновационных решений и ТРИЗ
+UID:bfb5d271f451dd8c4771ecf02c63b387
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Карпович Елена Анатольевна
 DTEND:20261128T091500Z
 LOCATION:7-406
 DTSTART:20261128T074500Z
 SUMMARY:ЛР Методики проектирования беспилотных летательных аппаратов различных аэродинамических схем
 UID:925e7d6918926d298809c80bdd1559f8
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Левин Дмитрий Николаевич
+DTEND:20261102T183000Z
+LOCATION:1-1 ангар
+DTSTART:20261102T170000Z
+SUMMARY:ПЗ Теория поиска инновационных решений и ТРИЗ
+UID:7315b0b24616381673769fd191a1db73
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Гнесин Евгений Михайлович
@@ -685,6 +680,14 @@ LOCATION:24-512
 DTSTART:20260925T151500Z
 SUMMARY:ЛК Инженерные методы проектирования конструкций БВС
 UID:71336e4e7507e277a14ebfee50670e12
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Левин Дмитрий Николаевич
+DTEND:20261116T183000Z
+LOCATION:1-1 ангар
+DTSTART:20261116T170000Z
+SUMMARY:ПЗ Теория поиска инновационных решений и ТРИЗ
+UID:fd6e4f7caf58ddf40266f3c4fb475fa2
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Яковлева Маргарита Владимировна
@@ -743,11 +746,20 @@ SUMMARY:Экзамен Алгоритмические и математичес�
 UID:583f518e08b24c9977591dcfd6ba287c
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Левин Дмитрий Николаевич
 DTEND:20261228T164500Z
 LOCATION:1-1 ангар
 DTSTART:20261228T151500Z
 SUMMARY:ЛК Теория поиска инновационных решений и ТРИЗ
-UID:1d0c14c1d00107ad1668b7e483c529e7
+UID:fbf0f9e5e99ace4fa931c41320eade99
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Левин Дмитрий Николаевич
+DTEND:20260921T183000Z
+LOCATION:1-1 ангар
+DTSTART:20260921T170000Z
+SUMMARY:ПЗ Теория поиска инновационных решений и ТРИЗ
+UID:da71eb47bd3447d4884150f8862bc8cb
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Хорев Тимофей Сергеевич
@@ -838,13 +850,6 @@ SUMMARY:ЛК Методики проектирования беспилотны�
 UID:3e1a4c708a5e39a629cb3d37c49a0129
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20261214T183000Z
-LOCATION:1-1 ангар
-DTSTART:20261214T170000Z
-SUMMARY:ПЗ Теория поиска инновационных решений и ТРИЗ
-UID:948d730f65fcf103da7260e4ace47bf6
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Пивоваров Дмитрий Евгеньевич
 DTEND:20261016T150000Z
 LOCATION:ГУК Б-322
@@ -893,11 +898,12 @@ SUMMARY:Экзамен Методики проектирования беспи�
 UID:dc575c900d5eca047c2c19401d28e10d
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20261019T183000Z
-LOCATION:1-1 ангар
-DTSTART:20261019T170000Z
-SUMMARY:ПЗ Теория поиска инновационных решений и ТРИЗ
-UID:abf1da7e0fcc2465181dddd8e01c6236
+DESCRIPTION:Агульник Алексей Борисович
+DTEND:20261111T183000Z
+LOCATION:7-404
+DTSTART:20261111T170000Z
+SUMMARY:ЛК Двигательные и энергетические установки БЛА
+UID:94b78f1c49577a2976d8b587ed2e8652
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Карпович Елена Анатольевна
@@ -908,14 +914,6 @@ SUMMARY:ЛК Методики проектирования беспилотны�
 UID:098123c82a44a682866c4dc8db4bd56b
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Агульник Алексей Борисович
-DTEND:20261111T183000Z
-LOCATION:7-404
-DTSTART:20261111T170000Z
-SUMMARY:ЛК Двигательные и энергетические установки БЛА
-UID:94b78f1c49577a2976d8b587ed2e8652
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Пивоваров Дмитрий Евгеньевич
 DTEND:20261127T183000Z
 LOCATION:ГУК Б-322
@@ -924,20 +922,20 @@ SUMMARY:ЛР Анализ и обработка данных
 UID:ffb467735fb2f4626db4cd604a787f82
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Агульник Алексей Борисович
-DTEND:20260902T183000Z
-LOCATION:7-404
-DTSTART:20260902T170000Z
-SUMMARY:ЛК Двигательные и энергетические установки БЛА
-UID:9fd5106e86d917daac646a38e384c0f5
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Хорев Тимофей Сергеевич
 DTEND:20261208T183000Z
 LOCATION:3-342
 DTSTART:20261208T170000Z
 SUMMARY:ЛК Алгоритмические и математические основы функционирования систем управления и навигации
 UID:9033936b7cfba50ce92a2c72f6232da9
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Агульник Алексей Борисович
+DTEND:20260902T183000Z
+LOCATION:7-404
+DTSTART:20260902T170000Z
+SUMMARY:ЛК Двигательные и энергетические установки БЛА
+UID:9fd5106e86d917daac646a38e384c0f5
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Дьяконов Дмитрий Александрович
@@ -962,6 +960,14 @@ LOCATION:3-342
 DTSTART:20261201T170000Z
 SUMMARY:ЛР Алгоритмические и математические основы функционирования систем управления и навигации
 UID:458f413aee7a0dfc7ce423a6d0764f74
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Левин Дмитрий Николаевич
+DTEND:20260907T164500Z
+LOCATION:1-1 ангар
+DTSTART:20260907T151500Z
+SUMMARY:ЛК Теория поиска инновационных решений и ТРИЗ
+UID:8818874130e22f74453d405b2bf31754
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Хорев Тимофей Сергеевич
@@ -1036,11 +1042,12 @@ SUMMARY:ЛР Двигательные и энергетические устан
 UID:ed0a785252e79105894552470de1fe9a
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20261102T183000Z
+DESCRIPTION:Левин Дмитрий Николаевич
+DTEND:20261102T164500Z
 LOCATION:1-1 ангар
-DTSTART:20261102T170000Z
-SUMMARY:ПЗ Теория поиска инновационных решений и ТРИЗ
-UID:2262087a8602cf689d29737db121c084
+DTSTART:20261102T151500Z
+SUMMARY:ЛК Теория поиска инновационных решений и ТРИЗ
+UID:e1ebf2904a9d79beb587bea520128652
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Пивоваров Дмитрий Евгеньевич
@@ -1123,13 +1130,6 @@ SUMMARY:ЛК Двигательные и энергетические устан
 UID:a38b35675601efdbe7b349b239c89bc3
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20261116T164500Z
-LOCATION:1-1 ангар
-DTSTART:20261116T151500Z
-SUMMARY:ЛК Теория поиска инновационных решений и ТРИЗ
-UID:ab187809c0bc4ba075f5200f044f182f
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Карпович Елена Анатольевна
 DTEND:20260905T131500Z
 LOCATION:7-406
@@ -1152,6 +1152,14 @@ LOCATION:ГУК Б-322
 DTSTART:20261127T133000Z
 SUMMARY:ЛК Анализ и обработка данных
 UID:548fb4223c84cdae4556ff935b9b7552
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Левин Дмитрий Николаевич
+DTEND:20261005T164500Z
+LOCATION:1-1 ангар
+DTSTART:20261005T151500Z
+SUMMARY:ЛК Теория поиска инновационных решений и ТРИЗ
+UID:b03cddbfb7896cec2270e61121ea06f5
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Хорев Тимофей Сергеевич
@@ -1226,6 +1234,14 @@ SUMMARY:ЛК Современные системы автоматизирова�
 UID:6c1cea322066cf0e91f571f87cae86a5
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Левин Дмитрий Николаевич
+DTEND:20261019T164500Z
+LOCATION:1-1 ангар
+DTSTART:20261019T151500Z
+SUMMARY:ЛК Теория поиска инновационных решений и ТРИЗ
+UID:647a07a4a9cea2fceae69b2157b704f3
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Пивоваров Дмитрий Евгеньевич
 DTEND:20261030T164500Z
 LOCATION:ГУК Б-322
@@ -1234,19 +1250,20 @@ SUMMARY:ЛР Анализ и обработка данных
 UID:b544f45c319fae2b248aaa62a751b564
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Левин Дмитрий Николаевич
+DTEND:20261019T183000Z
+LOCATION:1-1 ангар
+DTSTART:20261019T170000Z
+SUMMARY:ПЗ Теория поиска инновационных решений и ТРИЗ
+UID:8d7885fbd975abe9ddaeb4f8c4056bf5
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Хорев Тимофей Сергеевич
 DTEND:20260915T183000Z
 LOCATION:3-342
 DTSTART:20260915T170000Z
 SUMMARY:ЛК Алгоритмические и математические основы функционирования систем управления и навигации
 UID:c22c526a77e0c45854a5633cb36a0d64
-END:VEVENT
-BEGIN:VEVENT
-DTEND:20261102T164500Z
-LOCATION:1-1 ангар
-DTSTART:20261102T151500Z
-SUMMARY:ЛК Теория поиска инновационных решений и ТРИЗ
-UID:54f0749e883e20128d409ebb64e741a7
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Пивоваров Дмитрий Евгеньевич
