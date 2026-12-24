@@ -2,14 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Василевский Валерий Владимирович
-DTEND:20261211T073000Z
-LOCATION:5-405
-DTSTART:20261211T060000Z
-SUMMARY:ПЗ Занятие в группах индивидуальных траекторий. Смотреть расписание в личном кабинете.
-UID:45584f8f2057e107e6e020701f608f32
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Резниченко Вячеслав Иванович
 DTEND:20261006T113000Z
 LOCATION:7-525
@@ -245,11 +237,11 @@ SUMMARY:ЛК Прочность летательных аппаратов
 UID:df1760e72361fa025847165fc3a055f3
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20261119T131500Z
+DTEND:20261126T091500Z
 LOCATION:--каф.
-DTSTART:20261119T114500Z
+DTSTART:20261126T074500Z
 SUMMARY:ПЗ Военная подготовка
-UID:c7e5733e84719e7d46298abe5532b944
+UID:f14dada2eeb924d5fb94367fbb7af25b
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Маскайкина Анна Александровна
@@ -260,11 +252,12 @@ SUMMARY:ЛК Строительная механика композитных к
 UID:3a743b49b29c81591e4709a110a7995e
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20261126T091500Z
-LOCATION:--каф.
-DTSTART:20261126T074500Z
-SUMMARY:ПЗ Военная подготовка
-UID:f14dada2eeb924d5fb94367fbb7af25b
+DESCRIPTION:Резниченко Вячеслав Иванович
+DTEND:20261215T091500Z
+LOCATION:7-525
+DTSTART:20261215T074500Z
+SUMMARY:ЛК Производство элементов ЛА из композиционных материалов
+UID:54de6c2690a0b23cb3e5a5856f911570
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Маскайкина Анна Александровна
@@ -306,12 +299,12 @@ SUMMARY:ПЗ Военная подготовка
 UID:222fc03b21ae63b4a78bf443e0e4bd97
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Василевский Валерий Владимирович
-DTEND:20260918T073000Z
-LOCATION:5-405
-DTSTART:20260918T060000Z
-SUMMARY:ПЗ Занятие в группах индивидуальных траекторий. Смотреть расписание в личном кабинете.
-UID:bd02341aa5da50aa58277ca72ef828ac
+DESCRIPTION:Юдин Андрей Дмитриевич
+DTEND:20261009T091500Z
+LOCATION:24-318А
+DTSTART:20261009T074500Z
+SUMMARY:ПЗ Теория автоматического управления
+UID:6817de1e4ce82f41dda292369215ad76
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Юдин Андрей Дмитриевич
@@ -322,12 +315,12 @@ SUMMARY:ЛК Теория автоматического управления
 UID:a08d491b9548fbbb8c8685cc8d2a34e9
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Юдин Андрей Дмитриевич
-DTEND:20261009T091500Z
-LOCATION:24-318А
-DTSTART:20261009T074500Z
-SUMMARY:ПЗ Теория автоматического управления
-UID:6817de1e4ce82f41dda292369215ad76
+DESCRIPTION:Чекарева Елена Владимировна
+DTEND:20261205T164500Z
+LOCATION:24-318Б
+DTSTART:20261205T151500Z
+SUMMARY:ЛР Теория автоматического управления
+UID:ff8e7b3ef1302950789f06751ba698d4
 END:VEVENT
 BEGIN:VEVENT
 DTEND:20260903T073000Z
@@ -337,20 +330,12 @@ SUMMARY:ПЗ Военная подготовка
 UID:66b36d2ac149094cd03e95d55db5b616
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Василевский Валерий Владимирович
-DTEND:20261016T073000Z
+DESCRIPTION:Болдина Ирина Анатольевна
+DTEND:20261113T073000Z
 LOCATION:5-405
-DTSTART:20261016T060000Z
+DTSTART:20261113T060000Z
 SUMMARY:ПЗ Занятие в группах индивидуальных траекторий. Смотреть расписание в личном кабинете.
-UID:970eff95aaff089ed0a8f760ba35e9ed
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Чекарева Елена Владимировна
-DTEND:20261205T164500Z
-LOCATION:24-318Б
-DTSTART:20261205T151500Z
-SUMMARY:ЛР Теория автоматического управления
-UID:ff8e7b3ef1302950789f06751ba698d4
+UID:9216f24b4898ad316c3ede192b55fa63
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Маскайкина Анна Александровна
@@ -376,6 +361,14 @@ SUMMARY:ЛК Строительная механика композитных к
 UID:b0ee90c7830b68a85a1f3f82a639051c
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Болдина Ирина Анатольевна
+DTEND:20261030T073000Z
+LOCATION:5-405
+DTSTART:20261030T060000Z
+SUMMARY:ПЗ Занятие в группах индивидуальных траекторий. Смотреть расписание в личном кабинете.
+UID:196451078d300458ad15012b7ba00d0e
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Волков Антон Николаевич
 DTEND:20261023T131500Z
 LOCATION:24-400
@@ -399,6 +392,14 @@ SUMMARY:ПЗ Военная подготовка
 UID:be1f23a88d5098ccdb1b03782541d187
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Болдина Ирина Анатольевна
+DTEND:20260925T073000Z
+LOCATION:5-405
+DTSTART:20260925T060000Z
+SUMMARY:ПЗ Занятие в группах индивидуальных траекторий. Смотреть расписание в личном кабинете.
+UID:27dbbb2b8acd02b2c7ac2c80ac4da0c0
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Данилин Александр Николаевич
 DTEND:20270112T091500Z
 LOCATION:24-413
@@ -407,12 +408,12 @@ SUMMARY:Экзамен Теория анизотропных оболочек
 UID:a559e5c65438a044881dd0d921f49aa0
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Левкина Александра Александровна
-DTEND:20261023T073000Z
-LOCATION:5-404
-DTSTART:20261023T060000Z
+DESCRIPTION:Болдина Ирина Анатольевна
+DTEND:20261016T073000Z
+LOCATION:5-405
+DTSTART:20261016T060000Z
 SUMMARY:ПЗ Занятие в группах индивидуальных траекторий. Смотреть расписание в личном кабинете.
-UID:f613b8008e59dbb0689aa9243551f1b4
+UID:bbcbe87fd0cc17449ea557a8f4e07295
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Волков Антон Николаевич
@@ -460,14 +461,6 @@ SUMMARY:ПЗ Военная подготовка
 UID:81e9ec3d0f1162784fed443da829fe98
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Левкина Александра Александровна
-DTEND:20260925T073000Z
-LOCATION:5-404
-DTSTART:20260925T060000Z
-SUMMARY:ПЗ Занятие в группах индивидуальных траекторий. Смотреть расписание в личном кабинете.
-UID:360be4f04b7389c98acfb2fb9ae86cf8
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Резниченко Вячеслав Иванович
 DTEND:20261103T113000Z
 LOCATION:7-525
@@ -490,6 +483,13 @@ LOCATION:5-420
 DTSTART:20261116T133000Z
 SUMMARY:ПЗ Занятие в группах индивидуальных траекторий. Смотреть расписание в личном кабинете.
 UID:abd885c3a43a0e779a6c682920a79ce5
+END:VEVENT
+BEGIN:VEVENT
+DTEND:20261119T131500Z
+LOCATION:--каф.
+DTSTART:20261119T114500Z
+SUMMARY:ПЗ Военная подготовка
+UID:c7e5733e84719e7d46298abe5532b944
 END:VEVENT
 BEGIN:VEVENT
 DTEND:20261217T073000Z
@@ -672,14 +672,6 @@ SUMMARY:ЛР Теория автоматического управления
 UID:60234632834468b5f86c724e22a03265
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Левкина Александра Александровна
-DTEND:20261120T073000Z
-LOCATION:5-404
-DTSTART:20261120T060000Z
-SUMMARY:ПЗ Занятие в группах индивидуальных траекторий. Смотреть расписание в личном кабинете.
-UID:3ecfcf320836ee41f71743f0c4b1bda8
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Болдина Ирина Анатольевна
 DTEND:20261026T150000Z
 LOCATION:5-420
@@ -693,6 +685,14 @@ LOCATION:--каф.
 DTSTART:20260903T114500Z
 SUMMARY:ПЗ Военная подготовка
 UID:35cc9a52057e493c53adf718584bbe10
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Болдина Ирина Анатольевна
+DTEND:20260911T073000Z
+LOCATION:5-405
+DTSTART:20260911T060000Z
+SUMMARY:ПЗ Занятие в группах индивидуальных траекторий. Смотреть расписание в личном кабинете.
+UID:cc615ff18f008ced8898716416d05305
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Волков Антон Николаевич
@@ -763,6 +763,14 @@ LOCATION:24-310А
 DTSTART:20260929T114500Z
 SUMMARY:ЛР Прочность летательных аппаратов
 UID:e70d8da7ef740cdb14003c254ea16c55
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Болдина Ирина Анатольевна
+DTEND:20261106T073000Z
+LOCATION:5-405
+DTSTART:20261106T060000Z
+SUMMARY:ПЗ Занятие в группах индивидуальных траекторий. Смотреть расписание в личном кабинете.
+UID:d530df159ee4f83dfba9520ff90ef050
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Данилин Александр Николаевич
@@ -852,6 +860,14 @@ SUMMARY:ПЗ Военная подготовка
 UID:c86ba3614df3d1fd7160a85f960b4876
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Болдина Ирина Анатольевна
+DTEND:20261204T073000Z
+LOCATION:5-405
+DTSTART:20261204T060000Z
+SUMMARY:ПЗ Занятие в группах индивидуальных траекторий. Смотреть расписание в личном кабинете.
+UID:ac143eb7d1017795687c18624b7f503d
+END:VEVENT
+BEGIN:VEVENT
 DTEND:20260917T073000Z
 LOCATION:--каф.
 DTSTART:20260917T060000Z
@@ -881,6 +897,14 @@ LOCATION:24-400
 DTSTART:20261211T114500Z
 SUMMARY:ЛК Прочность летательных аппаратов
 UID:c171932f4c6d0715199b3123f90d9334
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Болдина Ирина Анатольевна
+DTEND:20261225T073000Z
+LOCATION:5-405
+DTSTART:20261225T060000Z
+SUMMARY:ПЗ Занятие в группах индивидуальных траекторий. Смотреть расписание в личном кабинете.
+UID:18dd31d9151390e0a1e49c92fd589000
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Резниченко Вячеслав Иванович
@@ -961,14 +985,6 @@ SUMMARY:ЛР Теория автоматического управления
 UID:5471a0cee7c7cfe57602ff671cb2cd21
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Левкина Александра Александровна
-DTEND:20261204T073000Z
-LOCATION:5-404
-DTSTART:20261204T060000Z
-SUMMARY:ПЗ Занятие в группах индивидуальных траекторий. Смотреть расписание в личном кабинете.
-UID:fa8ee5e72b572235eaa341a34d8a1f7c
-END:VEVENT
-BEGIN:VEVENT
 DTEND:20260917T131500Z
 LOCATION:--каф.
 DTSTART:20260917T114500Z
@@ -981,6 +997,14 @@ LOCATION:--каф.
 DTSTART:20261203T100000Z
 SUMMARY:ПЗ Военная подготовка
 UID:5d83aadbe351c3895a36f3f179ec17f3
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Болдина Ирина Анатольевна
+DTEND:20261002T073000Z
+LOCATION:5-405
+DTSTART:20261002T060000Z
+SUMMARY:ПЗ Занятие в группах индивидуальных траекторий. Смотреть расписание в личном кабинете.
+UID:d019071ef145ca7b3a6beb204c1c28f8
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Данилин Александр Николаевич
@@ -1004,14 +1028,6 @@ LOCATION:5-111
 DTSTART:20260921T114500Z
 SUMMARY:ЛК Занятие в группах индивидуальных траекторий. Смотреть расписание в личном кабинете.
 UID:33dc0eb55012460e6b212e83894f4327
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Василевский Валерий Владимирович
-DTEND:20261127T073000Z
-LOCATION:5-405
-DTSTART:20261127T060000Z
-SUMMARY:ПЗ Занятие в группах индивидуальных траекторий. Смотреть расписание в личном кабинете.
-UID:01e77017aab8ba28afb9b1d71fd75875
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Юдин Андрей Дмитриевич
@@ -1176,6 +1192,14 @@ SUMMARY:ЛК Производство элементов ЛА из композ�
 UID:f8f1d900fa458e872951332ab4d38e03
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Болдина Ирина Анатольевна
+DTEND:20261211T073000Z
+LOCATION:5-405
+DTSTART:20261211T060000Z
+SUMMARY:ПЗ Занятие в группах индивидуальных траекторий. Смотреть расписание в личном кабинете.
+UID:3321a855e483ea89229c281ca49949af
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Маскайкина Анна Александровна
 DTEND:20261212T131500Z
 LOCATION:24-507.1
@@ -1190,6 +1214,14 @@ LOCATION:24-507.1
 DTSTART:20261125T100000Z
 SUMMARY:ЛК Теория анизотропных оболочек
 UID:30106847de117be87431bf788d5c8945
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Болдина Ирина Анатольевна
+DTEND:20261127T073000Z
+LOCATION:5-405
+DTSTART:20261127T060000Z
+SUMMARY:ПЗ Занятие в группах индивидуальных траекторий. Смотреть расписание в личном кабинете.
+UID:67f4e48b8c2bd6fc3579bd216f2edc13
 END:VEVENT
 BEGIN:VEVENT
 DTEND:20261217T091500Z
@@ -1229,27 +1261,11 @@ SUMMARY:ЛР Прочность летательных аппаратов
 UID:fa97e221b880b703a04bea255cbe7c44
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Василевский Валерий Владимирович
-DTEND:20261113T073000Z
-LOCATION:5-405
-DTSTART:20261113T060000Z
-SUMMARY:ПЗ Занятие в группах индивидуальных траекторий. Смотреть расписание в личном кабинете.
-UID:919cdf8d92052c4475b521d1b3050e31
-END:VEVENT
-BEGIN:VEVENT
 DTEND:20260910T131500Z
 LOCATION:--каф.
 DTSTART:20260910T114500Z
 SUMMARY:ПЗ Военная подготовка
 UID:a2da05e1d94c9635e7974bc282aa945e
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Василевский Валерий Владимирович
-DTEND:20261030T073000Z
-LOCATION:5-405
-DTSTART:20261030T060000Z
-SUMMARY:ПЗ Занятие в группах индивидуальных траекторий. Смотреть расписание в личном кабинете.
-UID:21f923689e32de599d19f85e1b6df4b7
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Болдина Ирина Анатольевна
@@ -1276,19 +1292,19 @@ SUMMARY:ЛК Теория автоматического управления
 UID:0d8077d7abec9024c1c751ef1ec9edd5
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Левкина Александра Александровна
-DTEND:20261106T073000Z
-LOCATION:5-404
-DTSTART:20261106T060000Z
-SUMMARY:ПЗ Занятие в группах индивидуальных траекторий. Смотреть расписание в личном кабинете.
-UID:deb1627a371cde75f3e8ffdacbc6c3a3
-END:VEVENT
-BEGIN:VEVENT
 DTEND:20261112T091500Z
 LOCATION:--каф.
 DTSTART:20261112T074500Z
 SUMMARY:ПЗ Военная подготовка
 UID:65a1cd86e126ca2d87c822122b1373e8
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Маскайкина Анна Александровна
+DTEND:20261114T113000Z
+LOCATION:24-507.1
+DTSTART:20261114T100000Z
+SUMMARY:ЛК Строительная механика композитных конструкций
+UID:6e45413fab115c2526150146de41a8fe
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Маскайкина Анна Александровна
@@ -1323,12 +1339,12 @@ SUMMARY:ЛК Строительная механика композитных к
 UID:0506f00f1db1f3d4e7f6e979def428be
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Маскайкина Анна Александровна
-DTEND:20261107T113000Z
-LOCATION:24-507.1
-DTSTART:20261107T100000Z
-SUMMARY:ЛК Строительная механика композитных конструкций
-UID:59489ac41ac9ac770be866145ae73c7a
+DESCRIPTION:Болдина Ирина Анатольевна
+DTEND:20261009T073000Z
+LOCATION:5-405
+DTSTART:20261009T060000Z
+SUMMARY:ПЗ Занятие в группах индивидуальных траекторий. Смотреть расписание в личном кабинете.
+UID:95ad218a7fc3d32a59545f02e9753986
 END:VEVENT
 BEGIN:VEVENT
 DTEND:20261008T073000Z
@@ -1351,6 +1367,14 @@ LOCATION:--каф.
 DTSTART:20261001T074500Z
 SUMMARY:ПЗ Военная подготовка
 UID:76b0444adfd9dea89673ace7fa61bfe9
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Маскайкина Анна Александровна
+DTEND:20261107T113000Z
+LOCATION:24-507.1
+DTSTART:20261107T100000Z
+SUMMARY:ЛК Строительная механика композитных конструкций
+UID:59489ac41ac9ac770be866145ae73c7a
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Данилин Александр Николаевич
@@ -1480,14 +1504,6 @@ SUMMARY:Экзамен Прочность летательных аппарат�
 UID:3629148d5960e044f8879ef6ffc0e0d6
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Левкина Александра Александровна
-DTEND:20260911T073000Z
-LOCATION:5-404
-DTSTART:20260911T060000Z
-SUMMARY:ПЗ Занятие в группах индивидуальных траекторий. Смотреть расписание в личном кабинете.
-UID:e885b7af3d9f5a4e7f23af376524d3ac
-END:VEVENT
-BEGIN:VEVENT
 DTEND:20261015T113000Z
 LOCATION:--каф.
 DTSTART:20261015T100000Z
@@ -1607,6 +1623,14 @@ SUMMARY:ЛР Теория автоматического управления
 UID:b747c850b2b18c84232859c0fd430bbb
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Болдина Ирина Анатольевна
+DTEND:20260918T073000Z
+LOCATION:5-405
+DTSTART:20260918T060000Z
+SUMMARY:ПЗ Занятие в группах индивидуальных траекторий. Смотреть расписание в личном кабинете.
+UID:4d4bd4e2343a5c9fb1a82454391b4745
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Данилин Александр Николаевич
 DTEND:20260930T131500Z
 LOCATION:24-507.1
@@ -1685,14 +1709,6 @@ SUMMARY:ПЗ Занятие в группах индивидуальных тр�
 UID:23ac8303f4c2e04a359089cad09c22d5
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Василевский Валерий Владимирович
-DTEND:20261002T073000Z
-LOCATION:5-405
-DTSTART:20261002T060000Z
-SUMMARY:ПЗ Занятие в группах индивидуальных траекторий. Смотреть расписание в личном кабинете.
-UID:e202ec6bd51a6e8ca331ba603671aa4f
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Маскайкина Анна Александровна
 DTEND:20261128T131500Z
 LOCATION:24-507.1
@@ -1745,14 +1761,6 @@ LOCATION:--каф.
 DTSTART:20261119T074500Z
 SUMMARY:ПЗ Военная подготовка
 UID:4a8d7b05bb942f85ba479be67c00f894
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Резниченко Вячеслав Иванович
-DTEND:20261215T091500Z
-LOCATION:7-525
-DTSTART:20261215T074500Z
-SUMMARY:ЛК Производство элементов ЛА из композиционных материалов
-UID:54de6c2690a0b23cb3e5a5856f911570
 END:VEVENT
 BEGIN:VEVENT
 DTEND:20261029T091500Z
@@ -1856,14 +1864,6 @@ SUMMARY:ПЗ Военная подготовка
 UID:2f652bfe551cf48db574b8afbb80ccfa
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Василевский Валерий Владимирович
-DTEND:20261225T073000Z
-LOCATION:5-405
-DTSTART:20261225T060000Z
-SUMMARY:ПЗ Занятие в группах индивидуальных траекторий. Смотреть расписание в личном кабинете.
-UID:788b6c80cee400a9df31feffa3fdb673
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Волков Антон Николаевич
 DTEND:20261002T131500Z
 LOCATION:24-400
@@ -1877,14 +1877,6 @@ LOCATION:--каф.
 DTSTART:20261008T100000Z
 SUMMARY:ПЗ Военная подготовка
 UID:1a484d219324905bb50d8d0da2f6b005
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Левкина Александра Александровна
-DTEND:20261009T073000Z
-LOCATION:5-404
-DTSTART:20261009T060000Z
-SUMMARY:ПЗ Занятие в группах индивидуальных траекторий. Смотреть расписание в личном кабинете.
-UID:c946bb8edac63334c280b078710e6fa1
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Данилин Александр Николаевич
@@ -1939,6 +1931,14 @@ LOCATION:24-507.1
 DTSTART:20270116T100000Z
 SUMMARY:Экзамен Строительная механика композитных конструкций
 UID:f437affae0ec19135b69ea12fa51fb5a
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Болдина Ирина Анатольевна
+DTEND:20261218T073000Z
+LOCATION:5-405
+DTSTART:20261218T060000Z
+SUMMARY:ПЗ Занятие в группах индивидуальных траекторий. Смотреть расписание в личном кабинете.
+UID:e38c036a6b6b623703ba4c301f2b4f4a
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Юдин Андрей Дмитриевич
@@ -2024,14 +2024,6 @@ LOCATION:--каф.
 DTSTART:20261001T114500Z
 SUMMARY:ПЗ Военная подготовка
 UID:509cd032caa5519e7c1d67a2c78512e7
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Маскайкина Анна Александровна
-DTEND:20261114T113000Z
-LOCATION:24-507.1
-DTSTART:20261114T100000Z
-SUMMARY:ЛК Строительная механика композитных конструкций
-UID:6e45413fab115c2526150146de41a8fe
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Волков Антон Николаевич
@@ -2127,12 +2119,12 @@ SUMMARY:ПЗ Военная подготовка
 UID:dfe18b2928544bf2bf196c48cffb2ac3
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Волков Антон Николаевич
-DTEND:20261123T113000Z
-LOCATION:24-507.1
-DTSTART:20261123T100000Z
-SUMMARY:ПЗ Прочность летательных аппаратов
-UID:ba613b916e049ced5ce4da3c7f7681f9
+DESCRIPTION:Болдина Ирина Анатольевна
+DTEND:20261023T073000Z
+LOCATION:5-405
+DTSTART:20261023T060000Z
+SUMMARY:ПЗ Занятие в группах индивидуальных траекторий. Смотреть расписание в личном кабинете.
+UID:cbdb2247b83beacf37ba60ffd8252f44
 END:VEVENT
 BEGIN:VEVENT
 DTEND:20261001T073000Z
@@ -2157,6 +2149,22 @@ SUMMARY:ЛК Производство элементов ЛА из композ�
 UID:f0c9f0390e2358591000518f30a17331
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Болдина Ирина Анатольевна
+DTEND:20261120T073000Z
+LOCATION:5-405
+DTSTART:20261120T060000Z
+SUMMARY:ПЗ Занятие в группах индивидуальных траекторий. Смотреть расписание в личном кабинете.
+UID:edeb3f61bd2c200c4682d1c153f717b1
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Волков Антон Николаевич
+DTEND:20261123T113000Z
+LOCATION:24-507.1
+DTSTART:20261123T100000Z
+SUMMARY:ПЗ Прочность летательных аппаратов
+UID:ba613b916e049ced5ce4da3c7f7681f9
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Маскайкина Анна Александровна
 DTEND:20261205T113000Z
 LOCATION:24-507.1
@@ -2165,26 +2173,18 @@ SUMMARY:ЛК Строительная механика композитных к
 UID:70cadf8654ff5771e05997328d03b97d
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20261224T091500Z
-LOCATION:--каф.
-DTSTART:20261224T074500Z
-SUMMARY:ПЗ Военная подготовка
-UID:e7231feeb3c30191b82abbcb8fc01d6c
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Юдин Андрей Дмитриевич
-DTEND:20261225T113000Z
-LOCATION:24-400
-DTSTART:20261225T100000Z
-SUMMARY:ЛК Теория автоматического управления
-UID:513d7700ff193f976966fb1d6bc40cce
-END:VEVENT
-BEGIN:VEVENT
 DTEND:20261029T073000Z
 LOCATION:--каф.
 DTSTART:20261029T060000Z
 SUMMARY:ПЗ Военная подготовка
 UID:bbfe49851e35e4b6bc2e7ea3434615a4
+END:VEVENT
+BEGIN:VEVENT
+DTEND:20261224T091500Z
+LOCATION:--каф.
+DTSTART:20261224T074500Z
+SUMMARY:ПЗ Военная подготовка
+UID:e7231feeb3c30191b82abbcb8fc01d6c
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Волков Антон Николаевич
@@ -2203,12 +2203,12 @@ SUMMARY:ПЗ Строительная механика композитных к
 UID:eac75b75b5855022e50d3b4ec8838185
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Волков Антон Николаевич
-DTEND:20270125T073000Z
-LOCATION:24-413
-DTSTART:20270125T060000Z
-SUMMARY:Экзамен Прочность летательных аппаратов
-UID:a8640311ad5e2aadac1dc9249f9bce86
+DESCRIPTION:Юдин Андрей Дмитриевич
+DTEND:20261225T113000Z
+LOCATION:24-400
+DTSTART:20261225T100000Z
+SUMMARY:ЛК Теория автоматического управления
+UID:513d7700ff193f976966fb1d6bc40cce
 END:VEVENT
 BEGIN:VEVENT
 DTEND:20260910T113000Z
@@ -2226,12 +2226,12 @@ SUMMARY:ЛР Производство элементов ЛА из композ�
 UID:504850b435b5e2dfe2cb60aabd030929
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Левкина Александра Александровна
-DTEND:20261218T073000Z
-LOCATION:5-404
-DTSTART:20261218T060000Z
-SUMMARY:ПЗ Занятие в группах индивидуальных траекторий. Смотреть расписание в личном кабинете.
-UID:e51da49c288772870908634e27cc0d61
+DESCRIPTION:Волков Антон Николаевич
+DTEND:20270125T073000Z
+LOCATION:24-413
+DTSTART:20270125T060000Z
+SUMMARY:Экзамен Прочность летательных аппаратов
+UID:a8640311ad5e2aadac1dc9249f9bce86
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Маскайкина Анна Александровна
